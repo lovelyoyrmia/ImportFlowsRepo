@@ -6,7 +6,7 @@
 #  bw6_project_description: ""
 #     bw6_project_manifest: ["Manifest-Version: 1.0","Manifest-Version: 1.0",""]
 # bw6_project_dependencies: []
-#                  repoUrl: "github.com?owner=vinandreann&repo=ImportFlowsRepo"
+#                  repoUrl: "github.com?owner=lovelyoyrmia&repo=ImportFlowsRepo"
 #                    owner: "group:default/tibco-imported"
 
 apiVersion: backstage.io/v1alpha1
@@ -35,7 +35,7 @@ metadata:
   name: car-order-system
   description: car-order-system
   annotations:
-     github.com/project-slug: https://github.com/vinandreann/ImportFlowsRepo
+     github.com/project-slug: https://github.com/lovelyoyrmia/ImportFlowsRepo
   tags:
     - tibco-bw6
     - imported 

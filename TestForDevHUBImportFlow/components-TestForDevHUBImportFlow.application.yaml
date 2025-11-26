@@ -6,7 +6,7 @@
 #  bw6_project_description: ""
 #     bw6_project_manifest: ["Manifest-Version: 1.0","Manifest-Version: 1.0",""]
 # bw6_project_dependencies: []
-#                  repoUrl: "github.com?owner=vinandreann&repo=ImportFlowsRepo"
+#                  repoUrl: "github.com?owner=lovelyoyrmia&repo=ImportFlowsRepo"
 #                    owner: "group:default/tibco-imported"
 ---
 apiVersion: backstage.io/v1alpha1
@@ -19,7 +19,7 @@ metadata:
       - title: Business Works 6
         url: https://docs.tibco.com/products/tibco-activematrix-businessworks-6-10-0
     annotations:
-      github.com/project-slug: https://github.com/vinandreann/ImportFlowsRepo
+      github.com/project-slug: https://github.com/lovelyoyrmia/ImportFlowsRepo
 spec:
     type: bw-6-project
     lifecycle: production
